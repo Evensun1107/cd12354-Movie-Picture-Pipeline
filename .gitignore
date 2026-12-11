@@ -13,3 +13,5 @@ build/
 eks-describe.json
 smoke-source.json
 codebuild-trust.json
+
+.env
